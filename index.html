@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generative AI Chatbot</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- CSS File -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <h2>✨ AI Menu</h2>
+      <ul>
+        <li><a href="#home">🏠 Home</a></li>
+        <li><a href="#chatbot">🤖 AI Chatbot</a></li>
+        <li><a href="#settings">⚙️ Settings</a></li>
+        <li><a href="#about">📖 About</a></li>
+        <li><button class="theme-toggle" onclick="toggleTheme()">🌗 Toggle Theme</button></li>
+      </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <header>
+        <h1>Welcome to <span class="highlight">Generative AI Chatbot</span></h1>
+        <p>Explore, chat, and experience the power of AI in real time!</p>
+      </header>
+
+      <!-- Chatbot Section -->
+      <section id="chatbot" class="chat-section">
+        <h2>🤖 AI Chatbot</h2>
+        <div class="chat-window">
+          <div id="chat-log"></div>
+          <div class="chat-input-area">
+            <input type="text" id="user-input" placeholder="Type your message..." onkeypress="if(event.key==='Enter'){sendMessage()}">
+            <button onclick="sendMessage()">Send</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="about-section">
+        <h2>About This Project</h2>
+        <p>
+          This colorful and interactive Generative AI chatbot interface
+          is built entirely using HTML, CSS, and JavaScript. You can expand
+          it by connecting real AI models like OpenAI GPT or other APIs to make it fully intelligent.
+        </p>
+      </section>
+    </div>
+  </div>
+
+  <!-- JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
